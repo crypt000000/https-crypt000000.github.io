@@ -2,4 +2,4 @@ A single-page portfolio for Saidi Hamisi, an aspiring software engineer based in
 
 The Experience section covers his self-taught Python, C and C++ skills, with LeetCode practice and Replit deployments, and his work as a pit assistant at Brookswood Farms. The Recent Projects section features a side-scrolling fighter game built with the OpenBOR engine and JobHub, a vibecoded app that searches job feeds, tracks applications and autofills forms. A contact section lets visitors reach him by email or a form.
 
-Built with HTML and CSS and hosted on GitHub Pages. Live at https://crypt000000.github.io.
+Built with HTML and CSS and hosted on GitHub Pages. Live at https://crypt000000.github.io/https-crypt000000.github.io/
